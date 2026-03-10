@@ -1,0 +1,15 @@
+# Sistema Distribuído de Plantação - Etapa 5
+# Dependências principais
+
+# Kafka client
+kafka-python==2.0.2
+
+# Standard library extensions
+dataclasses==0.8; python_version<'3.7'
+
+# Optional dependencies for development/testing
+pytest==7.4.0
+pytest-asyncio==0.21.1
+
+# Utilities
+python-dateutil==2.8.2

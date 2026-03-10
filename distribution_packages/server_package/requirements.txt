@@ -1,0 +1,4 @@
+# Servidor - Kafka + Dashboard
+kafka-python==2.0.2
+flask==2.3.0
+flask-socketio==5.3.0
